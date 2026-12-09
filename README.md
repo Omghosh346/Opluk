@@ -1,2 +1,0 @@
-# Opluk
-About Opluk
